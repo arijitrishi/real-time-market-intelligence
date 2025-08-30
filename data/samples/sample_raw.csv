@@ -1,0 +1,11 @@
+tweet_id,username,user_id,timestamp,content,like_count,retweet_count,reply_count,quote_count,lang,source,query,url
+1,user0,1000,2025-08-29T09:26:24.027793+00:00,Sample tweet 0 about #nifty50 and #banknifty buy breakout rally!,33,0,5,1,en,synthetic,#nifty50,https://x.com/
+2,user1,1001,2025-08-29T09:21:24.027793+00:00,Sample tweet 1 about #nifty50 and #banknifty buy breakout rally!,3,16,1,1,en,synthetic,#nifty50,https://x.com/
+3,user2,1002,2025-08-29T09:16:24.027793+00:00,Sample tweet 2 about #nifty50 and #banknifty buy breakout rally!,31,5,7,1,en,synthetic,#nifty50,https://x.com/
+4,user0,1000,2025-08-29T09:11:24.027793+00:00,Sample tweet 3 about #nifty50 and #banknifty buy breakout rally!,4,8,1,4,en,synthetic,#nifty50,https://x.com/
+5,user1,1001,2025-08-29T09:06:24.027793+00:00,Sample tweet 4 about #nifty50 and #banknifty buy breakout rally!,8,6,0,2,en,synthetic,#nifty50,https://x.com/
+6,user2,1002,2025-08-29T09:01:24.027793+00:00,Sample tweet 5 about #nifty50 and #banknifty buy breakout rally!,38,9,9,0,en,synthetic,#nifty50,https://x.com/
+7,user0,1000,2025-08-29T08:56:24.027793+00:00,Sample tweet 6 about #nifty50 and #banknifty buy breakout rally!,39,0,6,0,en,synthetic,#nifty50,https://x.com/
+8,user1,1001,2025-08-29T08:51:24.027793+00:00,Sample tweet 7 about #nifty50 and #banknifty buy breakout rally!,44,0,8,4,en,synthetic,#nifty50,https://x.com/
+9,user2,1002,2025-08-29T08:46:24.027793+00:00,Sample tweet 8 about #nifty50 and #banknifty buy breakout rally!,49,4,9,2,en,synthetic,#nifty50,https://x.com/
+10,user0,1000,2025-08-29T08:41:24.027793+00:00,Sample tweet 9 about #nifty50 and #banknifty buy breakout rally!,23,4,2,2,en,synthetic,#nifty50,https://x.com/
